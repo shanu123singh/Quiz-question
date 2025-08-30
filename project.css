@@ -1,0 +1,78 @@
+/* project.css */
+
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+  background: #f4f4f9;
+  color: #333;
+}
+
+/* Heading */
+h1 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Quiz Container */
+.quiz-container {
+  width: 400px;
+  margin: auto;
+  padding: 20px;
+  border: 2px solid #444;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Question Text */
+.question {
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* Answer Options */
+.options button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background: #e0e0e0;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.options button:hover {
+  background: #d0d0d0;
+}
+
+/* Next Button */
+#next-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  display: none; /* hidden until needed */
+  transition: background 0.3s;
+}
+
+#next-btn:hover {
+  background: #0056b3;
+}
+
+/* Result Section */
+#result {
+  font-size: 20px;
+  margin-top: 20px;
+  font-weight: bold;
+  display: none; /* hidden until end */
+}
